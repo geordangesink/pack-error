@@ -1,0 +1,17 @@
+{
+  "name": "bare-pack-test",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "bare-os": "^3.6.2",
+    "bare-pack-drive": "^1.0.2",
+    "bare-path": "^3.0.0",
+    "localdrive": "^2.2.0"
+  }
+}
